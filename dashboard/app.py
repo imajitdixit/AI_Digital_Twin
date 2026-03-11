@@ -276,7 +276,7 @@ with st.sidebar:
         st.warning("🟡 API Offline — Using local data")
 
     st.markdown("---")
-    st.caption("Built with ❤️ by Sarthak G")
+    st.caption("Built with ❤️ by Ajit D")
     st.caption(f"v1.0.0 • {datetime.now().strftime('%Y-%m-%d')}")
 
 # ─── Load Data ────────────────────────────────────────────────────────────────

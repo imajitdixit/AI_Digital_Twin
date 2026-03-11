@@ -170,6 +170,6 @@ MIT License
 
 ## 👤 Author
 
-**Sarthak G** — Data Scientist & Analyst
+**Ajit D** — Data Scientist & Analyst
 
 *Built as an industry-grade portfolio project demonstrating data engineering, machine learning, deep learning, reinforcement learning, deployment, and product thinking.*
